@@ -1,0 +1,27 @@
+{
+  "name": "vdash",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate-sql": "bun run scripts/generateSampleData.js",
+    "create-db": "start public/create-database.html"
+  },
+  "dependencies": {
+    "@duckdb/duckdb-wasm": "^1.33.1-dev18.0",
+    "ag-charts-community": "^13.1.0",
+    "ag-charts-vue3": "^13.1.0",
+    "ag-grid-community": "^35.1.0",
+    "ag-grid-vue3": "^35.1.0",
+    "vue": "^3.5.28",
+    "vue-router": "^5.0.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.4",
+    "vite": "^7.3.1",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}
